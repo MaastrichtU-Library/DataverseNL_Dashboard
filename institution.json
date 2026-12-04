@@ -2,18 +2,18 @@
   "_help": "Everything specific to one institution. Another institution copies this file and changes the values. Texts with 'en' and 'nl' appear in the English and Dutch reports.",
 
   "dataverse_url": "https://dataverse.nl",
-  "root_alias": "maastricht",
+  "root_alias": "UU",
 
-  "name": {"en": "Maastricht University", "nl": "Universiteit Maastricht"},
-  "short_name": "UM",
-  "department": {"en": "University Library · Research Data Management",
-                 "nl": "Universiteitsbibliotheek · Research Data Management"},
+  "name": {"en": "Utrecht University", "nl": "Universiteit Utrecht"},
+  "short_name": "UU",
+  "department": {"en": "University Library · Research Data Support",
+                 "nl": "Universiteitsbibliotheek · Research Data Support"},
 
-  "logo": "assets/um-logo.png",
+  "logo": "assets/uu-logo.png",
   "colours": {
     "_help": "primary: headings, links, main chart colour. accent: second chart colour and highlights. Hex codes.",
-    "primary": "#001c3d",
-    "accent": "#e84e10"
+    "primary": "#FFCD00",
+    "accent": "#000000"
   },
 
   "default_language": "en",
@@ -21,12 +21,12 @@
 
   "main_units": {
     "_help": "Top-level collections that are the institution's main units (faculties, schools). Alias: short name. Every other top-level collection is shown as 'other collections'.",
-    "FacultyofPsychologyandNeuroscience": "FPN",
-    "SBE-UM": "SBE",
-    "FHML": "FHML",
-    "FASoS": "FASoS",
-    "law": "Law",
-    "FSE": "FSE"
+    "geosciences": "GEO",
+    "humanitiesuu": "GW",
+    "uulaw": "REBO",
+    "UUscience": "BETA",
+    "UUsocial": "FSW",
+    "uuvetmedicine": "DGK"
   },
   "main_unit_label": {
     "en": {"one": "faculty", "many": "faculties"},
@@ -35,10 +35,6 @@
 
   "other_short_names": {
     "_help": "Optional short names for the other top-level collections. Without one, the collection's own name is used.",
-    "UNU-MERIT": "UNU-MERIT",
-    "DataHub": "DataHub",
-    "MUMC": "MUMC+",
-    "UB-UM": "Library",
-    "Zuyderland": "Zuyderland"
+    "UUother": "Other"
   }
 }
